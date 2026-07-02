@@ -1,0 +1,6 @@
+{
+  "name": "Ladipage DJI Pocket 4",
+  "description": "Trang web giới thiệu và bán sản phẩm DJI Pocket 4 Standard Combo dành cho nhà sáng tạo nội dung, hỗ trợ xem và xuất file index.html tiện lợi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
